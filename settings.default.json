@@ -1,0 +1,19 @@
+{
+  "theme": "dark",
+  "accent": "#b072ff",
+  "background_path": "assets/tamers12345-tamers.gif",
+  "background_enabled": true,
+  "background_animate": true,
+  "background_dim": 0.18,
+  "icon_path": "assets/tamers12345-mlp.ico",
+  "show_available": true,
+  "show_taken": true,
+  "show_unknown": true,
+  "min_len": 3,
+  "max_len": 16,
+  "contains": "",
+  "startswith": "",
+  "endswith": "",
+  "allowed_regex": "",
+  "table_search": ""
+}

@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# virtual env
+.venv/
+venv/
+
+# pycharm / ide
+.idea/
+*.iml
+
+# pyinstaller
+build/
+dist/
+*.spec.bak
+
+# local settings (generated on run)
+settings.json
+
+# os
+.DS_Store
+Thumbs.db
